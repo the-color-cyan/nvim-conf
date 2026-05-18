@@ -7,30 +7,6 @@ vim.opt.shiftwidth = 2
 vim.opt.expandtab = true
 vim.opt.scrolloff = 10
 
--- Remote/SSH responsiveness profile.
--- Enable explicitly with `NVIM_SSH_FAST=1 nvim`. Keeps redraws cheap on high-latency
--- terminals such as PowerShell -> SSH -> wezterm.
-if vim.env.NVIM_SSH_FAST == "1" then
-	vim.opt.lazyredraw = true
-	vim.opt.cursorline = false
-	vim.opt.cursorcolumn = false
-	vim.opt.relativenumber = false
-	vim.opt.number = true
-	vim.opt.signcolumn = "yes:1"
-	vim.opt.updatetime = 500
-	vim.opt.timeoutlen = 300
-	vim.opt.ttimeoutlen = 10
-	vim.opt.synmaxcol = 240
-	vim.opt.redrawtime = 500
-	vim.opt.laststatus = 2
-	vim.opt.showtabline = 1
-	vim.diagnostic.config({
-		virtual_text = false,
-		virtual_lines = false,
-		update_in_insert = false,
-	})
-end
-
 -- markdown-preview
 vim.g.mkdp_port = 6969
 
