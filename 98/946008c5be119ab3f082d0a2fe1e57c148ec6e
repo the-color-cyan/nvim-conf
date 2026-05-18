@@ -1,0 +1,19 @@
+lua/plugins/cord.lua
+  s_fac5929dc2764d::t_643f4ef85ba040 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "98946008c5be119ab3f082d0a2fe1e57c148ec6e",
+  "prompts": {},
+  "sessions": {
+    "s_fac5929dc2764d": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019e38f6-e5e5-7dac-b0ca-5e6bb0f4a5ec",
+        "model": "gpt-5.5"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
