@@ -1,5 +1,6 @@
 return {
 	"cursortab/cursortab.nvim",
+	enabled = vim.env.NVIM_SSH_FAST ~= "1",
 	lazy = false,
 	build = "cd server && go build",
 	opts = {

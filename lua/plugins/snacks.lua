@@ -1,4 +1,8 @@
 ---custom logo type beat
+local function icon(ascii, glyph)
+	return vim.g.ascii_icons and ascii or glyph
+end
+
 return {
 	"snacks.nvim",
 	opts = {
@@ -20,15 +24,15 @@ return {
          -- stylua: ignore
          ---@type snacks.dashboard.Item[]
          keys = {
-           { icon = " ", key = "f", desc = "find file", action = ":lua Snacks.dashboard.pick('files')" },
-           { icon = " ", key = "n", desc = "new file", action = ":ene | startinsert" },
-           { icon = " ", key = "g", desc = "find text", action = ":lua Snacks.dashboard.pick('live_grep')" },
-           { icon = " ", key = "r", desc = "recent files", action = ":lua Snacks.dashboard.pick('oldfiles')" },
-           { icon = " ", key = "c", desc = "config", action = ":lua Snacks.dashboard.pick('files', {cwd = vim.fn.stdpath('config')})" },
-           { icon = " ", key = "s", desc = "restore session", section = "session" },
-           { icon = " ", key = "x", desc = "lazy extras", action = ":LazyExtras" },
-           { icon = "󰒲 ", key = "l", desc = "lazy", action = ":Lazy" },
-           { icon = " ", key = "q", desc = "quit", action = ":qa" },
+           { icon = icon("F ", " "), key = "f", desc = "find file", action = ":lua Snacks.dashboard.pick('files')" },
+           { icon = icon("N ", " "), key = "n", desc = "new file", action = ":ene | startinsert" },
+           { icon = icon("G ", " "), key = "g", desc = "find text", action = ":lua Snacks.dashboard.pick('live_grep')" },
+           { icon = icon("R ", " "), key = "r", desc = "recent files", action = ":lua Snacks.dashboard.pick('oldfiles')" },
+           { icon = icon("C ", " "), key = "c", desc = "config", action = ":lua Snacks.dashboard.pick('files', {cwd = vim.fn.stdpath('config')})" },
+           { icon = icon("S ", " "), key = "s", desc = "restore session", section = "session" },
+           { icon = icon("X ", " "), key = "x", desc = "lazy extras", action = ":LazyExtras" },
+           { icon = icon("L ", "󰒲 "), key = "l", desc = "lazy", action = ":Lazy" },
+           { icon = icon("Q ", " "), key = "q", desc = "quit", action = ":qa" },
          },
 			},
 			sections = {
@@ -44,11 +48,11 @@ return {
 					padding = 5,
 				},
 				{ section = "keys", gap = 0, padding = 1 },
-				{ pane = 2, icon = " ", title = "Recent Files", section = "recent_files", indent = 2, padding = 1 },
-				{ pane = 2, icon = " ", title = "Projects", section = "projects", indent = 2, padding = 1 },
+				{ pane = 2, icon = icon("R ", " "), title = "Recent Files", section = "recent_files", indent = 2, padding = 1 },
+				{ pane = 2, icon = icon("P ", " "), title = "Projects", section = "projects", indent = 2, padding = 1 },
 				{
 					pane = 2,
-					icon = " ",
+					icon = icon("G ", " "),
 					title = "Git Status",
 					section = "terminal",
 					enabled = function()

@@ -14,6 +14,13 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
+-- Toggle all local ASCII icon compatibility overrides.
+-- Default: enabled for this environment. Disable with either:
+--   NVIM_ASCII_ICONS=0 nvim
+-- or, before loading this file: vim.g.ascii_icons = false
+local ascii_icons = vim.g.ascii_icons ~= false and vim.env.NVIM_ASCII_ICONS ~= "0"
+vim.g.ascii_icons = ascii_icons
+
 require("lazy").setup({
     spec = {
         -- add LazyVim and import its plugins
@@ -35,6 +42,29 @@ require("lazy").setup({
         enabled = true, -- check for plugin updates periodically
         notify = false, -- notify on update
     }, -- automatically check for plugin updates
+    ui = ascii_icons and {
+        icons = {
+            cmd = "> ",
+            config = "C ",
+            debug = "D ",
+            event = "E ",
+            favorite = "* ",
+            ft = "F ",
+            init = "I ",
+            import = "M ",
+            keys = "K ",
+            lazy = "L ",
+            loaded = "*",
+            not_loaded = "o",
+            plugin = "P ",
+            runtime = "R ",
+            require = "Q ",
+            source = "S ",
+            start = "+ ",
+            task = "v ",
+            list = { "*", ">", "+", "-" },
+        },
+    } or nil,
     performance = {
         rtp = {
             -- disable some rtp plugins

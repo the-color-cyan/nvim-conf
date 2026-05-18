@@ -1,5 +1,6 @@
 return {
 	"vyfor/cord.nvim",
+	enabled = vim.env.SSH_CONNECTION == nil and vim.env.NVIM_SSH_FAST ~= "1",
 	build = ":Cord update",
 	opts = {
 		editor = {
