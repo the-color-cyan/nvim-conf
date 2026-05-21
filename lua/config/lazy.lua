@@ -15,10 +15,10 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 -- Toggle all local ASCII icon compatibility overrides.
--- Default: enabled for this environment. Disable with either:
---   NVIM_ASCII_ICONS=0 nvim
--- or, before loading this file: vim.g.ascii_icons = false
-local ascii_icons = vim.g.ascii_icons ~= false and vim.env.NVIM_ASCII_ICONS ~= "0"
+-- Default: disabled. Enable on machines that need it with:
+--   NVIM_ASCII_ICONS=1 nvim
+-- or, before loading this file: vim.g.ascii_icons = true
+local ascii_icons = vim.g.ascii_icons == true or vim.env.NVIM_ASCII_ICONS == "1"
 vim.g.ascii_icons = ascii_icons
 
 require("lazy").setup({
