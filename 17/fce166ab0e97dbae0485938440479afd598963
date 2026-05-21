@@ -1,0 +1,19 @@
+lua/config/autocmds.lua
+  s_3681a106be4f38::t_ce459e50f17b54 12-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "17fce166ab0e97dbae0485938440479afd598963",
+  "prompts": {},
+  "sessions": {
+    "s_3681a106be4f38": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019e4b1a-1921-7457-8cb0-674af9ee7bc8",
+        "model": "gpt-5.5"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
