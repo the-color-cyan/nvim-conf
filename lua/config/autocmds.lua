@@ -9,6 +9,21 @@
 
 vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
 
+-- Markdown diagnostics tend to be noisy (especially prose/style linting).
+-- Keep LSP/features available, but suppress all diagnostics for markdown buffers.
+local function disable_markdown_diagnostics(buf)
+	local filetype = vim.bo[buf].filetype
+	if filetype == "markdown" or filetype == "markdown.mdx" then
+		vim.diagnostic.enable(false, { bufnr = buf })
+	end
+end
+
+vim.api.nvim_create_autocmd({ "FileType", "BufEnter", "LspAttach" }, {
+	callback = function(args)
+		disable_markdown_diagnostics(args.buf)
+	end,
+})
+
 -- overwrite tab spacing for F# files
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = "fsharp",
