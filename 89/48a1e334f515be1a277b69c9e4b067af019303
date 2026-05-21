@@ -1,0 +1,19 @@
+lua/config/lazy.lua
+  s_ebb7a1af5f90b0::t_8eeb87692066fe 18-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "8948a1e334f515be1a277b69c9e4b067af019303",
+  "prompts": {},
+  "sessions": {
+    "s_ebb7a1af5f90b0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019e4b23-d419-73af-8b06-e2d5e9b6eae8",
+        "model": "gpt-5.5"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
