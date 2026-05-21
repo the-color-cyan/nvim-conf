@@ -9,6 +9,22 @@
 
 vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
 
+-- Keep this config checkout up to date when Neovim starts.
+-- Runs in the background and only notifies when something changed or failed.
+vim.schedule(function()
+	local config_dir = vim.fn.stdpath("config")
+	vim.system({ "git", "-C", config_dir, "pull", "--ff-only", "--autostash" }, { text = true }, function(result)
+		vim.schedule(function()
+			local output = vim.trim((result.stdout or "") .. "\n" .. (result.stderr or ""))
+			if result.code ~= 0 then
+				vim.notify("Failed to update Neovim config:\n" .. output, vim.log.levels.WARN)
+			elseif output ~= "" and not output:find("Already up to date", 1, true) and not output:find("Already up%-to%-date", 1) then
+				vim.notify("Updated Neovim config from remote. Restart Neovim to use any config changes.", vim.log.levels.INFO)
+			end
+		end)
+	end)
+end)
+
 -- Markdown diagnostics tend to be noisy (especially prose/style linting).
 -- Keep LSP/features available, but suppress all diagnostics for markdown buffers.
 local function disable_markdown_diagnostics(buf)
