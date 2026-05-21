@@ -25,7 +25,7 @@ vim.diagnostic.config({
 vim.opt.guicursor = ""
 
 -- ASCII icon compatibility for environments without a Nerd Font.
--- Toggle off with: NVIM_ASCII_ICONS=0 nvim
+-- Enable with: NVIM_ASCII_ICONS=1 nvim
 -- LazyVim's defaults use Nerd Font glyphs in diagnostics, git signs, completion
 -- kinds, statusline components, etc. Keep the labels short and plain so they
 -- render correctly in restricted terminals.
