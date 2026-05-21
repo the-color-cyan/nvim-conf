@@ -1,0 +1,19 @@
+lua/config/options.lua
+  s_ebb7a1af5f90b0::t_75374ccdd90503 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "ba51df3fe28f5110c3078ed318cf1dbe6ecb140c",
+  "prompts": {},
+  "sessions": {
+    "s_ebb7a1af5f90b0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019e4b23-d419-73af-8b06-e2d5e9b6eae8",
+        "model": "gpt-5.5"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
