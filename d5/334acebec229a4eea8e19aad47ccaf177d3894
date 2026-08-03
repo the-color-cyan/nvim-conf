@@ -1,0 +1,23 @@
+lua/plugins/rose-pine.lua
+  s_bf2ad3bcaf005d::t_d9e560ddda58e6 2-7,9-16
+lua/plugins/nvim-cmp.lua
+  s_bf2ad3bcaf005d::t_b2ec25e46f0db4 6
+lua/config/keymaps.lua
+  s_bf2ad3bcaf005d::t_a667f2ed42c665 7-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "d5334acebec229a4eea8e19aad47ccaf177d3894",
+  "prompts": {},
+  "sessions": {
+    "s_bf2ad3bcaf005d": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019fc641-0924-7949-8bce-c40fd83e1429",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
