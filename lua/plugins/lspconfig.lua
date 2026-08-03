@@ -11,29 +11,6 @@ return {
 				enabled = not is_win(),
 				cmd = { "nil" },
 			},
-
-			-- TypeScript / JavaScript. Let LazyVim/mason-lspconfig start the server so
-			-- LazyVim's LSP keymaps/capabilities (including gd) stay intact.
-			vtsls = {
-				settings = {
-					vtsls = {
-						autoUseWorkspaceTsdk = true,
-					},
-					typescript = {
-						updateImportsOnFileMove = { enabled = "always" },
-					},
-				},
-			},
-
-			-- rust_analyzer = {
-			-- 	mason = false,
-			-- 	enabled = true,
-			-- },
-
-			-- fsautocomplete = {
-			-- 	mason = false,
-			-- 	enabled = true,
-			-- },
 		},
 	},
 }

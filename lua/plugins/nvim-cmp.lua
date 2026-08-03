@@ -1,15 +1,9 @@
 -- nvim-cmp config
 -- https://github.com/hrsh7th/nvim-cmp
--- if true then
--- 	return {}
--- end
-
-local cmp = require("cmp")
-
 return {
 	"hrsh7th/nvim-cmp",
-	priority = 1000,
 	opts = function(_, opts)
+		local cmp = require("cmp")
 		local mappings = vim.tbl_extend("force", opts.mapping or {}, {
 
 			-- Shift+Enter closes menu and inserts new line
@@ -30,11 +24,6 @@ return {
 				else
 					fallback()
 				end
-			end,
-
-			-- Ctrl+Space for ai_accept
-			["<C-Space>"] = function(fallback)
-				return LazyVim.cmp.map({ "ai_accept" }, fallback)()
 			end,
 
 			-- Ctrl+; to open completions menu

@@ -4,6 +4,12 @@
 
 local map = vim.keymap.set
 
+-- native kj escape mappings
+map("i", "kj", "<Esc>")
+map("c", "kj", "<C-c>")
+map("t", "kj", "<C-\\><C-n>")
+map({ "v", "s" }, "kj", "<Esc>")
+
 -- move to window using <ctrl> arrow keys
 map("n", "<C-Left>", "<C-w>h", { desc = "Go to Left Window", remap = true })
 map("n", "<C-Down>", "<C-w>j", { desc = "Go to Lower Window", remap = true })
