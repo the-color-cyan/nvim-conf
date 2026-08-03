@@ -1,0 +1,14 @@
+.gitignore
+  h_441bd1542c405a 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "1f453fe92fadcaa88f97cc7b6d0235794fccfda6",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
