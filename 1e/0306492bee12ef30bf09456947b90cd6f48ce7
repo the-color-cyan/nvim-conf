@@ -1,0 +1,14 @@
+lazyvim.json
+  h_441bd1542c405a 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "1e0306492bee12ef30bf09456947b90cd6f48ce7",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
