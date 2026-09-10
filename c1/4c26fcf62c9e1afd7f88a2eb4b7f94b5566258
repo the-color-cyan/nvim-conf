@@ -1,0 +1,20 @@
+lua/plugins/colorscheme.lua
+  s_948e003d8f810f::t_ecb64714fbae9a 5
+  s_948e003d8f810f::t_8ca72bdccc955c 1-4,6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c14c26fcf62c9e1afd7f88a2eb4b7f94b5566258",
+  "prompts": {},
+  "sessions": {
+    "s_948e003d8f810f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a08c64-21cb-7269-a0e4-ecbe81a2332d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
