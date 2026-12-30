@@ -1,0 +1,14 @@
+lua/plugins/lint.lua
+  h_441bd1542c405a 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b29f51fa470dd66da90efa37c39d1e9267f9ac5",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
