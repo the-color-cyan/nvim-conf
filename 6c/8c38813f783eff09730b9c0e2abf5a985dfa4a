@@ -1,0 +1,16 @@
+lazyvim.json
+  h_441bd1542c405a 31
+lua/plugins/lspconfig.lua
+  h_441bd1542c405a 14-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6c8c38813f783eff09730b9c0e2abf5a985dfa4a",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
