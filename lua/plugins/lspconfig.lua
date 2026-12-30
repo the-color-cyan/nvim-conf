@@ -11,6 +11,10 @@ return {
 				enabled = not is_win(),
 				cmd = { "nil" },
 			},
+			gopls = {
+				mason = false,
+				cmd = { "/run/current-system/sw/bin/gopls" },
+			},
 		},
 	},
 }
