@@ -1,0 +1,14 @@
+lua/plugins/snacks.lua
+  h_441bd1542c405a 51-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8043910396807e21abc685292df88007c151b3a5",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
