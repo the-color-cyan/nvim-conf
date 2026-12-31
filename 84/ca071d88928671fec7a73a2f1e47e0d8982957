@@ -1,0 +1,14 @@
+lua/plugins/cord.lua
+  h_441bd1542c405a 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84ca071d88928671fec7a73a2f1e47e0d8982957",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
