@@ -1,0 +1,14 @@
+lua/plugins/colorscheme.lua
+  h_441bd1542c405a 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c136b4f0aa1fccc0f440be1b3c3d1cd284e089ac",
+  "prompts": {},
+  "humans": {
+    "h_441bd1542c405a": {
+      "author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
